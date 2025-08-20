@@ -1,0 +1,24 @@
+ul {
+  display: flex;
+  justify-content: space-around;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  list-style: none;
+  width: 150px;
+  height: 50px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+li:hover {
+  background-color: aqua;
+  border: 1px solid rebeccapurple;
+  width: 170px;
+  height: 70px;
+  font-size: 35px;
+}
